@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset id="intro" style="color: pink;">
+        Username: 
+        <input type="text" name="username" placeholder="Username">
+        <br><br>
+        Email:
+        <input type="email" name="email">
+        <br><br>
+        Age:
+        <input type="number" name="age" max="40" min="18" step="2">
+        <br><br>
+    </fieldset>
+
+    <fieldset id="dept" style="color: rgb(237, 6, 45);">
+        Department:
+        <input type="radio" name="dept" value="cse"> CSE
+        <input type="radio" name="dept" value="eee"> EEE
+        <input type="radio" name="dept" value="bba"> BBA
+        <input type="radio" name="dept" value="english">ENGLISH
+        <br><br>
+
+        Skills:
+        <input type="checkbox" name="skill1">C++
+        <input type="checkbox" name="skill2">JAVA
+        <input type="checkbox" name="skill3">PHYTON
+        <br><br>
+    
+
+        Your CV:
+        <input type="file">
+        <br><br>
+    </fieldset>
+
+        Middle Name:
+        <input type="text" disabled>
+        <br><br>
+
+        DOB:
+        <input type="date" name="dob">
+        <br><br>
+
+        City:
+        <select name="" id="">
+            <option value="">Select your city </option>
+            <option value="dhk">Dhaka</option>
+            <option value="raj">Rajshahi</option>
+            <option value="naoga">Naogaon</option>
+            <option value="goda">Godagari</option>
+        </select>
+        <br><br>
+        <fieldset id="dept" style="color: rgb(237, 6, 45);">
+        Write about yourself: <br>
+        <textarea name="" id="" placeholder="write about yourself" rows="10" cols="20"></textarea>
+
+        <button onclick="alert('Your from is submitted');">Click Here</button>
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+
+        <input type="hidden" name="country" value="Norway">
+    </fieldset>
+    </form>
+    <br><br><br><br>
+
+    <form action="">
+        <label for="">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+            Gender:
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male" >Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female" >Female</label>
+
+        </label>
+
+    </form>
+</body>
+</html>
